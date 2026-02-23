@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Gestion Étudiants</string>
+    <string name="hint_name">Nom complet</string>
+    <string name="hint_department">Filière</string>
+    <string name="btn_add">Ajouter</string>
+    <string name="btn_update">Modifier</string>
+    <string name="btn_add_grade">Ajouter une note</string>
+    <string name="hint_subject">Matière</string>
+    <string name="hint_grade">Note</string>
+    <string name="no_grades">Aucune note pour cet étudiant</string>
+</resources>
